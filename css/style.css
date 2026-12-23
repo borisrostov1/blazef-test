@@ -47,3 +47,9 @@ td strong{color:#172019}
   .field-note,.microcopy,.muted{font-size:12px}
   th,td{font-size:12px;padding:12px 10px}
 }
+
+/* Manufacturer frame catalogue */
+.manufacturer-catalog table{min-width:820px}
+.source-link{color:#315b25;text-decoration:underline;text-underline-offset:3px;font-weight:700;white-space:nowrap}
+.verified-label{display:block;margin-top:5px;color:#315b25;font:600 11px 'DM Mono',monospace;text-transform:uppercase}
+.weight-note{display:block;max-width:210px;margin-top:4px;color:#555d56;font-size:11px;line-height:1.4}
