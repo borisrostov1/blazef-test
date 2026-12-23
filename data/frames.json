@@ -1,0 +1,166 @@
+{
+  "classes": {
+    "3": {
+      "name": "3\" (cinewhoop)",
+      "short": "Indoor flying and smooth filming",
+      "stack": "20×20 mm",
+      "battery": "4S 850–1100 mAh",
+      "maxWeight": 400,
+      "weights": {
+        "plastic": 50,
+        "carbon": 70,
+        "aluminum": 110
+      },
+      "props": "Compact platform for indoor flying and smooth filming. Up to 3-inch propellers.",
+      "note": {
+        "plastic": "Plastic is common on small cinewhoop frames.",
+        "carbon": "Carbon fibre offers stiffness at low weight.",
+        "aluminum": "Aluminium is uncommon in this class."
+      }
+    },
+    "4": {
+      "name": "4\" (cruise / freestyle)",
+      "short": "Cruising and light freestyle",
+      "stack": "20×20 mm",
+      "battery": "4S 1300 mAh",
+      "maxWeight": 650,
+      "weights": {
+        "carbon": 95,
+        "aluminum": 140
+      },
+      "props": "A compact platform between 3-inch and 5-inch classes.",
+      "note": {
+        "carbon": "Carbon fibre is a common frame material.",
+        "aluminum": "Aluminium is uncommon and model-specific."
+      }
+    },
+    "5": {
+      "name": "5\" (freestyle / racing)",
+      "short": "Freestyle, racing and filming",
+      "stack": "20×20 or 30.5×30.5 mm",
+      "battery": "4S / 6S 1300–1500 mAh",
+      "maxWeight": 1000,
+      "weights": {
+        "carbon": 115,
+        "aluminum": 180
+      },
+      "props": "A widely used size with a broad component ecosystem.",
+      "note": {
+        "carbon": "Carbon fibre is common for 5-inch frames.",
+        "aluminum": "Aluminium may be used for selected parts or specialised frames."
+      }
+    },
+    "6": {
+      "name": "6\" (all-round)",
+      "short": "Freestyle and cruising",
+      "stack": "30.5×30.5 mm",
+      "battery": "6S 2200 mAh",
+      "maxWeight": 1300,
+      "weights": {
+        "carbon": 140,
+        "aluminum": 220
+      },
+      "props": "A balance between compact handling and larger propellers.",
+      "note": {
+        "carbon": "Carbon fibre is common for this class.",
+        "aluminum": "Aluminium use depends on the frame design."
+      }
+    },
+    "7": {
+      "name": "7\" (long-range class)",
+      "short": "Cruising and long-range hobby builds",
+      "stack": "30.5×30.5 mm",
+      "battery": "6S 3000–4000 mAh",
+      "maxWeight": 2000,
+      "weights": {
+        "carbon": 165,
+        "aluminum": 260
+      },
+      "props": "A larger frame class typically using propellers up to 7 inches.",
+      "note": {
+        "carbon": "Carbon fibre is common for this class.",
+        "aluminum": "Aluminium use depends on the frame design."
+      }
+    },
+    "8": {
+      "name": "8\" (large platform)",
+      "short": "Large camera platforms and cruising",
+      "stack": "30.5×30.5 mm",
+      "battery": "6S 5000–6000 mAh",
+      "maxWeight": 2500,
+      "weights": {
+        "carbon": 250,
+        "aluminum": 380
+      },
+      "props": "Large frame class. Check every component against the frame maker's specifications.",
+      "note": {
+        "carbon": "Carbon fibre is common for larger frames.",
+        "aluminum": "Aluminium may be used in specialised designs."
+      }
+    },
+    "9": {
+      "name": "9\" (large platform)",
+      "short": "Large-format hobby platforms",
+      "stack": "30.5×30.5 mm",
+      "battery": "6S 8000–10000 mAh",
+      "maxWeight": 3200,
+      "weights": {
+        "carbon": 320,
+        "aluminum": 470
+      },
+      "props": "Large propeller class requiring model-specific component checks.",
+      "note": {
+        "carbon": "Carbon fibre is common for larger frames.",
+        "aluminum": "Aluminium may be used in specialised designs."
+      }
+    },
+    "10": {
+      "name": "10\" (large platform)",
+      "short": "Large camera and utility platforms",
+      "stack": "30.5×30.5 mm",
+      "battery": "6S 8000–10000 mAh",
+      "maxWeight": 4000,
+      "weights": {
+        "carbon": 400,
+        "aluminum": 550
+      },
+      "props": "Large frame class. Values are indicative only.",
+      "note": {
+        "carbon": "Carbon fibre is common for larger frames.",
+        "aluminum": "Aluminium may be used in specialised designs."
+      }
+    },
+    "13": {
+      "name": "13\" (X-class)",
+      "short": "Very large-format platforms",
+      "stack": "Model-specific",
+      "battery": "Model-specific",
+      "maxWeight": 6000,
+      "weights": {
+        "carbon": 520,
+        "aluminum": 750
+      },
+      "props": "Very large frame class; use manufacturer documentation for all limits.",
+      "note": {
+        "carbon": "Carbon fibre is common in large frames.",
+        "aluminum": "Aluminium may be used in specialised designs."
+      }
+    },
+    "15": {
+      "name": "15\" (X-class)",
+      "short": "Very large-format platforms",
+      "stack": "Model-specific",
+      "battery": "Model-specific",
+      "maxWeight": 8000,
+      "weights": {
+        "carbon": 600,
+        "aluminum": 850
+      },
+      "props": "Very large frame class; use manufacturer documentation for all limits.",
+      "note": {
+        "carbon": "Carbon fibre is common in large frames.",
+        "aluminum": "Aluminium may be used in specialised designs."
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "category": "frames",
+  "items": [],
+  "itemSchema": {
+    "id": "unique-slug",
+    "brand": "Manufacturer",
+    "model": "Product model",
+    "classInch": 5,
+    "weightG": 100,
+    "material": "carbon-fibre",
+    "mounting": {
+      "stack": "20x20",
+      "camera": "",
+      "motor": ""
+    },
+    "dimensions": {},
+    "image": "assets/images/frames/example.webp",
+    "sourceUrl": "https://manufacturer.example/product",
+    "offers": [
+      {
+        "store": "Store name",
+        "url": "https://store.example/product",
+        "price": null,
+        "currency": "EUR",
+        "availability": "unknown",
+        "affiliate": false
+      }
+    ],
+    "verifiedAt": "YYYY-MM-DD",
+    "notes": "Source-backed product notes"
+  }
+}

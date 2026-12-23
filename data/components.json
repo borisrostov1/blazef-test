@@ -1,0 +1,196 @@
+{
+  "components": {
+    "3": {
+      "Motors (set of 4)": [
+        {
+          "id": "a1",
+          "name": "1404 3800 KV (4S)",
+          "weight": 44
+        },
+        {
+          "id": "a2",
+          "name": "1506 3000 KV (4S)",
+          "weight": 52
+        }
+      ],
+      "Propellers": [
+        {
+          "id": "b1",
+          "name": "3-inch (3040)",
+          "weight": 5
+        },
+        {
+          "id": "b2",
+          "name": "3-inch (3045)",
+          "weight": 7
+        }
+      ],
+      "Stack (FC + 4-in-1 ESC)": [
+        {
+          "id": "c1",
+          "name": "20×20 mm, 20–30 A (example)",
+          "weight": 45
+        }
+      ],
+      "Battery": [
+        {
+          "id": "d1",
+          "name": "4S 850 mAh (example)",
+          "weight": 115
+        },
+        {
+          "id": "d2",
+          "name": "4S 1100 mAh (example)",
+          "weight": 145
+        }
+      ],
+      "Video system": [
+        {
+          "id": "e1",
+          "name": "Compact analogue system (example)",
+          "weight": 25
+        }
+      ],
+      "Receiver": [
+        {
+          "id": "f1",
+          "name": "ELRS compact receiver (example)",
+          "weight": 3
+        }
+      ]
+    },
+    "5": {
+      "Motors (set of 4)": [
+        {
+          "id": "a1",
+          "name": "2207 / 2306, 2300–2600 KV (4S, example)",
+          "weight": 136
+        },
+        {
+          "id": "a2",
+          "name": "2207 / 2306, 1750–1950 KV (6S, example)",
+          "weight": 136
+        }
+      ],
+      "Propellers": [
+        {
+          "id": "b1",
+          "name": "5×4×3 (example)",
+          "weight": 12
+        },
+        {
+          "id": "b2",
+          "name": "5×4.3×3 (example)",
+          "weight": 15
+        }
+      ],
+      "Stack": [
+        {
+          "id": "c1",
+          "name": "20×20 mm + ESC 45 A (example)",
+          "weight": 100
+        },
+        {
+          "id": "c2",
+          "name": "30.5×30.5 mm + ESC 60 A (example)",
+          "weight": 130
+        }
+      ],
+      "Battery": [
+        {
+          "id": "d1",
+          "name": "4S 1300 mAh (example)",
+          "weight": 185
+        },
+        {
+          "id": "d2",
+          "name": "6S 1500 mAh (example)",
+          "weight": 220
+        }
+      ],
+      "Video system": [
+        {
+          "id": "e1",
+          "name": "Analogue camera + VTX (example)",
+          "weight": 35
+        },
+        {
+          "id": "e2",
+          "name": "Digital video unit (example)",
+          "weight": 105
+        }
+      ],
+      "Receiver": [
+        {
+          "id": "f1",
+          "name": "ELRS 2.4 GHz receiver (example)",
+          "weight": 5
+        }
+      ]
+    },
+    "7": {
+      "Motors (set of 4)": [
+        {
+          "id": "a1",
+          "name": "2806.5 / 2810, 1300–1600 KV (6S, example)",
+          "weight": 220
+        },
+        {
+          "id": "a2",
+          "name": "2810, 1100 KV (6S, example)",
+          "weight": 240
+        }
+      ],
+      "Propellers": [
+        {
+          "id": "b1",
+          "name": "7-inch (7040, example)",
+          "weight": 35
+        },
+        {
+          "id": "b2",
+          "name": "7-inch (7045, example)",
+          "weight": 40
+        }
+      ],
+      "Stack": [
+        {
+          "id": "c1",
+          "name": "30.5×30.5 mm + ESC 50 A (example)",
+          "weight": 160
+        },
+        {
+          "id": "c2",
+          "name": "30.5×30.5 mm + ESC 60 A (example)",
+          "weight": 190
+        }
+      ],
+      "Battery": [
+        {
+          "id": "d1",
+          "name": "6S 3000 mAh (example)",
+          "weight": 480
+        },
+        {
+          "id": "d2",
+          "name": "6S 4000 mAh (example)",
+          "weight": 650
+        }
+      ],
+      "Video system": [
+        {
+          "id": "e1",
+          "name": "Video system + antenna (example)",
+          "weight": 50
+        }
+      ],
+      "Receiver": [
+        {
+          "id": "f1",
+          "name": "ELRS receiver (example)",
+          "weight": 10
+        }
+      ]
+    }
+  }
+}

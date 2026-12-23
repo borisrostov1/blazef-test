@@ -1,0 +1,25 @@
+{
+  "materials": [
+    {
+      "id": "plastic",
+      "name": {
+        "ru": "Пластик",
+        "en": "Plastic"
+      }
+    },
+    {
+      "id": "carbon",
+      "name": {
+        "ru": "Карбон",
+        "en": "Carbon fibre"
+      }
+    },
+    {
+      "id": "aluminum",
+      "name": {
+        "ru": "Алюминий",
+        "en": "Aluminium"
+      }
+    }
+  ]
+}
