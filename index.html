@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BLAZEF FPV Builder — explore frame classes and estimate a hobby build configuration.">
+  <meta name="theme-color" content="#ffffff">
+  <title>BLAZEF — FPV Builder</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <div id="app" v-cloak>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="BLAZEF home"><span class="brand-mark">B</span><span>BLAZEF</span></a>
+      <nav class="main-nav" aria-label="Main navigation"><a href="#builder">{{ t('builder') }}</a><a href="#frames">{{ t('frames') }}</a><a href="#about">{{ t('about') }}</a></nav>
+      <label class="language-picker"><span class="sr-only">Language</span><select v-model="lang" aria-label="Language"><option value="en">EN</option><option value="ru">RU</option></select></label>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <p class="eyebrow">FPV BUILDING PLATFORM</p>
+        <h1>{{ t('heroTitle') }}</h1>
+        <p class="hero-copy">{{ t('heroCopy') }}</p>
+        <a class="primary-link" href="#builder">{{ t('startBuilding') }} <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section id="builder" class="section builder-section">
+        <div class="section-heading"><div><p class="eyebrow">01 / BUILDER</p><h2>{{ t('builder') }}</h2></div><p>{{ t('builderIntro') }}</p></div>
+        <div class="builder-layout">
+          <aside class="sidebar">
+            <section class="panel">
+              <h3>{{ t('frameSetup') }}</h3>
+              <label class="field-label" for="frame-class">{{ t('frameClass') }}</label>
+              <select id="frame-class" class="control" v-model="selectedFrame">
+                <option v-for="key in orderedFrames" :key="key" :value="key">{{ frameName(key) }}</option>
+              </select>
+              <span class="field-label">{{ t('material') }}</span>
+              <label class="radio-line" v-for="material in materials" :key="material.id">
+                <input type="radio" name="material" :value="material.id" v-model="selectedMaterial" :disabled="!currentFrame.weights[material.id]">
+                <span>{{ material.name[lang] }}</span><small v-if="currentFrame.weights[material.id]">{{ currentFrame.weights[material.id] }} g</small>
+              </label>
+              <p class="field-note">{{ materialNote }}</p>
+            </section>
+            <section class="panel">
+              <h3>{{ t('selectedFrame') }}</h3>
+              <p>{{ currentFrame.props }}</p>
+              <dl class="spec-list"><div><dt>{{ t('stack') }}</dt><dd>{{ currentFrame.stack }}</dd></div><div><dt>{{ t('battery') }}</dt><dd>{{ currentFrame.battery }}</dd></div><div><dt>{{ t('referenceLimit') }}</dt><dd>{{ currentFrame.maxWeight }} g</dd></div></dl>
+            </section>
+            <section class="panel weight-panel">
+              <h3>{{ t('weightEstimate') }}</h3>
+              <div class="weight-number">{{ totalWeight }} <span>g</span></div>
+              <p class="muted">{{ t('ofReference') }} {{ currentFrame.maxWeight }} g · {{ percentage }}%</p>
+              <div class="weight-track" role="progressbar" :aria-valuenow="Math.min(percentage,100)" aria-valuemin="0" aria-valuemax="100"><div class="weight-fill" :class="status" :style="{width: barWidth}"></div></div>
+              <p class="status-text" :class="status">{{ statusText }}</p>
+              <p class="microcopy">{{ t('weightCaveat') }}</p>
+            </section>
+          </aside>
+
+          <div class="builder-main">
+            <section class="panel components-panel">
+              <div class="panel-heading"><div><p class="eyebrow">02 / CONFIGURATION</p><h3>{{ t('components') }}</h3></div><span class="tag">{{ t('illustrativeData') }}</span></div>
+              <div v-if="hasCatalog" class="component-grid">
+                <article class="component-card" v-for="(items, category) in currentComponents" :key="category">
+                  <label class="field-label" :for="'component-' + slug(category)">{{ category }}</label>
+                  <select class="control" :id="'component-' + slug(category)" v-model="selection[category]">
+                    <option v-for="item in items" :key="item.id" :value="item.id">{{ item.name }} · {{ item.weight }} g</option>
+                  </select>
+                </article>
+              </div>
+              <div v-else class="empty-state"><strong>{{ t('noComponentsTitle') }}</strong><p>{{ t('noComponentsCopy') }}</p></div>
+            </section>
+            <section id="frames" class="panel frame-catalog">
+              <div class="panel-heading"><div><p class="eyebrow">03 / REFERENCE</p><h3>{{ t('frameClasses') }}</h3></div><span class="tag">{{ orderedFrames.length }} {{ t('classes') }}</span></div>
+              <div class="table-wrap"><table><thead><tr><th>{{ t('class') }}</th><th>{{ t('use') }}</th><th>{{ t('stack') }}</th><th>{{ t('battery') }}</th><th>{{ t('referenceLimit') }}</th><th></th></tr></thead><tbody><tr v-for="key in orderedFrames" :key="key" :class="{'selected-row': key === selectedFrame}"><td><strong>{{ frameName(key) }}</strong></td><td>{{ DATA.frames[key].short }}</td><td>{{ DATA.frames[key].stack }}</td><td>{{ DATA.frames[key].battery }}</td><td>{{ DATA.frames[key].maxWeight }} g</td><td><button class="text-button" type="button" @click="selectedFrame = key">{{ t('select') }}</button></td></tr></tbody></table></div>
+              <p class="microcopy">{{ t('frameCatalogNote') }}</p>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section"><p class="eyebrow">04 / ABOUT</p><h2>{{ t('aboutTitle') }}</h2><p>{{ t('aboutCopy') }}</p></section>
+      <section class="disclaimer"><strong>{{ t('noticeTitle') }}</strong> {{ t('noticeCopy') }}</section>
+    </main>
+    <footer class="site-footer"><span>© {{ new Date().getFullYear() }} BLAZEF</span><span>FPV BUILDING PLATFORM</span></footer>
+  </div>
+</body>
+</html>
